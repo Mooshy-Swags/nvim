@@ -22,3 +22,8 @@ map("n", "<C-p>", "<cmd>Telescope find_files<CR>")
 map("n", "<C-f>", "<cmd>Telescope live_grep<CR>")
 map("n", "<leader>fb", "<cmd>Telescope buffers<CR>")
 map("n", "<leader>fh", "<cmd>Telescope help_tags<CR>")
+
+-- Keep cursor centered after big jumps
+map("n", "<C-u>", "<C-u>zz")
+map("n", "<C-d>", "<C-d>zz")
+map("n", "G", "Gzz")
