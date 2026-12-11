@@ -19,7 +19,7 @@ return {
       "neovim/nvim-lspconfig",
     },
     opts = {
-      ensure_installed = { "lua_ls", "vimls" },
+      ensure_installed = { "lua_ls", "vimls", "rust_analyzer" },
     },
     config = function(_, opts)
       require("mason-lspconfig").setup(opts)
